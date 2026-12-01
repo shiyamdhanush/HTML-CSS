@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    h1{
+        background-color: aqua;
+        color: blue;
+    }
+    #s{
+        color: red;
+        background: color #ff475f;;
+        text-align: center;
+    }
+    .fan{
+        background-color:rgb(75,46,10);
+        border: solid,2px,rebeccapurple;
+        border-radius: 20px;
+        letter-spacing: 200px;
+        max-width:device-width;
+   
+    }
+    .fan::before{
+        background-size: cover;
+         background-image:url(images\ \(2\).jpg);
+         opacity: 0.8px;
+    }
+    #q{
+             margin: 40px 30px 20px 10px;
+             opacity: 0.5;
+             font-size: 40px;
+
+    }
+    div h1{
+        color: blueviolet;
+        display: inline;
+        height: 200px;
+        width: 300px;      
+    }
+
+    ol{
+        list-style-type: square;
+    }
+    ul{
+        list-style-type:upper-roman;
+    }
+    input[type]{
+        background-color: forestgreen;
+       
+        
+    }
+    input[type="password"]{
+        background-color: lemonchiffon;
+       
+    }
+    #d{
+        text-transform: capitalize;
+    }
+    label{
+        font-weight: bold;
+    }
+    p::first-letter{
+        color: firebrick;
+        font-size: 30px;
+    }
+    p::first-letter{
+        color: greenyellow;
+    }
+    p::before{
+        content:'solve';
+    }
+    p::after{
+        content: 'hello';
+    }
+    ul li::marker{
+        color: cadetblue;
+    }
+    p::selection{
+        color: darkgoldenrod;
+        background-color: rgb(136, 29, 120);
+    }
+    a:link{
+        color: rgb(102, 91, 151);
+        text-decoration: none;
+    }
+       a:visited{
+        color: red;
+        
+    }
+    a:hover{
+        color: green;
+        font-size: 2em;
+        border: solid 2px yellow;
+    }
+    a:active{
+        background-color: darksalmon;
+    }
+    li:first-child{
+        background-color: blue;
+    }
+    li:last-child{
+        background-color: blueviolet;
+    }
+    li:nth-child(3){
+        background-color: aquamarine;
+    }
+     li:nth-child(3n){
+        background-color: aquamarine;
+    }
+     li:nth-child(3n+1){
+        background-color: rgb(117, 24, 112);
+    }
+     li:nth-child(3n+2){
+        background-color: rgb(174, 209, 46);
+    }
+
+ 
+</style>
+</head>
+<body>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Officiis, ad! Maiores earum non vero, eaque aliquam, odio molestiae, nam illum dicta placeat explicabo expedita quae doloribus laborum. Quisquam nemo debitis laudantium quis tempore, illum adipisci unde, reprehenderit at facere cumque. In sapiente odit, commodi architecto eos obcaecati quo voluptate assumenda, accusamus ullam autem voluptas quisquam aperiam? Tempore blanditiis fugit eaque asperiores maiores sit itaque vero, nemo obcaecati mollitia dicta praesentium soluta sapiente hic commodi impedit doloribus, veritatis molestiae! Rem minima accusantium voluptatibus doloribus amet quos tenetur animi aspernatur, vel odio at hic corrupti, facilis rerum eius, explicabo atque? Consectetur, voluptates!</p>
+    <div id="q"> box
+        <h1 style="font-size: 30px;">qwe</h1>
+        <h1>uyt</h1>
+    </div>
+    <div class="j">
+        <ul>
+            <li>cat</li>
+            <li>rat</li>
+            <li>pet</li>
+            <li>net</li>
+            <li>set</li>
+            <li>jet</li>
+            <li>cat</li>
+            <li>rat</li>
+            <li>pet</li>
+            <li>net</li>
+            <li>set</li>
+            <li>jet</li>
+        </ul>
+        <ol>
+            <li>lion</li>
+            <li>tiger</li>
+        </ol>
+    </div>
+    <div id="d">
+   <label >name:</label> <input type="text" name="name"><br><br>
+   <label >password:</label> <input type="password" name="password">
+   </div>
+    <h1>Hi</h1>
+    <h1 id="s">hello</h1>
+    <h2>Hi</h2>
+    <h2 class="fan">fan dom</h2>
+    <h3>Hi</h3>
+    <h4>Hi</h4>
+    <h5>Hi</h5>
+    <h6>Hi</h6>
+<p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Atque, adipisci. Officia voluptatum iusto repellendus, doloremque, vitae qui inventore assumenda nemo aperiam sequi earum quasi, debitis exercitationem accusantium dignissimos in. Officiis?</p>
+<a id="v" href="https://www.facebook.com" target="_blank"> Facebook</a>
+    
+</body>
+</html>
