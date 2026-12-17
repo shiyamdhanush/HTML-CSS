@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Attribute Selectors</title>
+
+    <style>
+        /* 1. [attribute] */
+        /*  *Selects all input elements that contain the required attribute.
+
+            *background-color gives the input a light-yellow background.
+
+            *border adds an orange border. */
+        
+        input[required] {
+            background-color: lightyellow;
+            border: 2px solid orange;
+        }
+
+        /* 2. [attribute="value"] */
+
+        /* *Selects input elements whose type is exactly text.
+        *Changes their background color to light blue. */
+
+        input[type="text"] {
+            background-color: lightblue;
+        }
+
+        /* 3. [attribute~="value"] */
+
+            /* Contains a separate word */
+
+
+        p[class~="student"] {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* 4. [attribute|="value"] */
+
+        /* Exact value or value followed by hyphen(-). */
+
+        p[lang|="en"] {
+            background-color: lightpink;
+        }
+
+        /* 5. [attribute^="value"] */
+
+        /* Starts with the given value. */
+
+        a[href^="https"] {
+            color: red;
+        }
+
+        /* 6. [attribute$="value"] */
+            /* Ends with the given value. */
+
+        a[href$=".pdf"] {
+            background-color: lightgreen;
+            padding: 5px;
+        }
+
+        /* 7. [attribute*="value"] */
+
+        /* Contains the given substring. */
+
+        img[alt*="flower"] {
+            border: 4px solid purple;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Attribute Selectors</h1>
+
+    <h2>1. [attribute]</h2>
+    <input type="text" required placeholder="Enter your name">
+
+    <h2>2. [attribute="value"]</h2>
+    <input type="text" placeholder="Enter your email">
+
+    <h2>3. [attribute~="value"]</h2>
+    <p class="student topper">I am a student.</p>
+
+    <h2>4. [attribute|="value"]</h2>
+    <p lang="en-US">Welcome to HTML and CSS.</p>
+
+    <h2>5. [attribute^="value"]</h2>
+    <a href="https://www.google.com">Visit Google</a>
+
+    <h2>6. [attribute$="value"]</h2>
+    <br><br>
+    <a href="notes.pdf">Download PDF Notes</a>
+
+    <h2>7. [attribute*="value"]</h2>
+    <br><br>
+    <img src="flower.jpg" alt="beautiful flower image"
+         width="150">
+
+</body>
+</html>
